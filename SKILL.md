@@ -2,7 +2,7 @@
 name: 007ai-gif-stickers
 description: 使用 007AI gptimage2.6_gr 和 imgBB 将参考图或文字制作成 GIF 动态聊天表情包。支持 Windows/macOS 环境初始化、首次配置双 Key、参考图上传、异步生成与恢复。仅输出 GIF。
 metadata:
-  version: "1.3.2"
+  version: "1.3.3"
 ---
 
 # GIF 表情包
@@ -360,7 +360,7 @@ GIF 保存并通过技术验证后，脚本自动打开成品所在文件位置�
 
 ## 分发
 
-当前版本为 V1.3.2，版本号同时记录于根目录 `VERSION`。
+当前版本为 V1.3.3，版本号同时记录于根目录 `VERSION`。
 分发版不含任何 Key，不内置兜底 Key，不从环境变量、其他 Skill 或宿主配置借用凭据。
 接收者首次使用须自行配置 007AI 和 imgBB 两个 Key；缺失时停止，不提交任务。
 
